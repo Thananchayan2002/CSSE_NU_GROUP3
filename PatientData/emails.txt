@@ -1,0 +1,16 @@
+Admin
+--------
+admin@hospital.com
+admin123
+
+
+staff
+-------
+sakthi@gmail.com
+sakthi
+
+
+Doctor
+-------
+meenakshi@gmail.com
+meenakshi
