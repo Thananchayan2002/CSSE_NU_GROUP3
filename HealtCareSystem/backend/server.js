@@ -14,7 +14,7 @@ const patientRoute = require("./routes/Patient.js");
 const appointmentRoute = require("./routes/Appointment.js");
 const medicalRecordRoute = require("./routes/MedicalRecord.js");
 const doctorScheduleRoute = require("./routes/DoctorSchedule.js");
-
+ 
 dotenv.config();
 const app = express();
 
